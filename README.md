@@ -11,16 +11,6 @@
     <a href="https://discord.com/channels/@gemisme01"><img src="https://img.shields.io/badge/Discord-%40gemisme-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
   </p>
 </div>
-Currently Learning<br>
-<div>
-▸ Writing cleaner and more maintainable code<br>
-▸ Improving backend development skills<br>
-▸ Building modern web applications<br>
-▸ Exploring AI integration in software products<br>
-▸ Software Testing<br>
-▸ Artificial Intelligence & Machine Learning<br>
-▸ Cybersecurity<br>
-▸ DevOps & Cloud Computing<br>
 
 </div>
 <div align="center">  
